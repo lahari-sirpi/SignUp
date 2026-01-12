@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1b3d4c, #2f4479, #202372);
+}
+
+/* Card */
+.signup-container {
+  width: 380px;
+  padding: 36px 32px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 28px;
+  font-size: 28px;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Inputs */
+.signup-container input,
+.signup-container select {
+  width: 100%;
+  padding: 14px 15px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(0, 0, 0, 0.45);
+  color: #f0f0f0;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.signup-container input:focus,
+.signup-container select:focus {
+  background: rgba(0, 0, 0, 0.65);
+  box-shadow: 0 0 0 3px rgba(148, 54, 68, 0.6);
+}
+
+.signup-container input::placeholder {
+  color: #d1d1d1;
+}
+
+.signup-container select {
+  cursor: pointer;
+}
+
+/* Button */
+.signup-container button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #b72d7f, #943644);
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-container button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(183, 45, 127, 0.6);
+}
+
+/* Messages */
+.message {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Success & Error */
+.message.success {
+  color: #4ade80; /* green */
+}
+
+.message.error {
+  color: #f87171; /* red */
+}
